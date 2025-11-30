@@ -1,0 +1,151 @@
+.team-page {
+  font-family: "Poppins", sans-serif;
+}
+
+/* -------- Blue Header Section -------- */
+.blue-section {
+  background-color: #0066ff;
+  color: #fff;
+  text-align: center;
+  padding: 80px 20px;
+  background-image: url("https://www.transparenttextures.com/patterns/dark-mosaic.png");
+  background-size: cover;
+  position: relative;
+}
+
+.blue-section h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+  text-transform: capitalize;
+}
+
+.blue-section p {
+  font-size: 1.1rem;
+  margin-bottom: 30px;
+  opacity: 0.9;
+}
+
+.btn-group {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.btn-primary,
+.btn-secondary {
+  border: none;
+  padding: 12px 28px;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-primary {
+  background-color: #fff;
+  color: #0066ff;
+  font-weight: 600;
+}
+
+.btn-primary:hover {
+  background-color: #e0e0e0;
+}
+
+.btn-secondary {
+  background-color: transparent;
+  border: 2px solid #fff;
+  color: #fff;
+}
+
+.btn-secondary:hover {
+  background-color: #fff;
+  color: #0066ff;
+}
+
+/* -------- Team Section -------- */
+.team-section {
+  text-align: center;
+  background-color: #f6f9fc;
+  padding: 80px 20px;
+}
+
+.team-section h3 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.team-desc {
+  color: #555;
+  font-size: 1rem;
+  max-width: 700px;
+  margin: 0 auto 60px;
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+  justify-content: center;
+}
+
+.team-card {
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 30px 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+}
+
+.team-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+}
+
+.team-card img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 15px;
+}
+
+.team-card h4 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.team-card p {
+  color: #777;
+  font-size: 0.95rem;
+  margin-bottom: 10px;
+}
+
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  font-size: 1.1rem;
+  color: #0066ff;
+}
+
+.social-icons i {
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.social-icons i:hover {
+  color: #0047b3;
+}
+
+/* -------- Responsive -------- */
+@media (max-width: 768px) {
+  .blue-section h2 {
+    font-size: 1.6rem;
+  }
+  .team-card {
+    padding: 25px 15px;
+  }
+}

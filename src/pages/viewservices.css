@@ -1,0 +1,109 @@
+.services-page {
+  background-color: #f9fbff;
+  padding: 60px 100px;
+  font-family: "Poppins", sans-serif;
+}
+
+.services-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.services-title {
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: #0a1f44;
+  margin-bottom: 15px;
+}
+
+.services-description {
+  font-size: 1rem;
+  color: #555;
+  max-width: 900px;
+  margin: 0 auto;
+  line-height: 1.7;
+}
+
+.services-subsection {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.services-subsection h2 {
+  font-size: 1.5rem;
+  color: #0a1f44;
+  font-weight: 600;
+}
+
+.services-subsection h4 {
+  color: #1565c0;
+  margin-top: 10px;
+  font-weight: 500;
+}
+
+.services-subsection p {
+  color: #555;
+  max-width: 850px;
+  margin: 10px auto;
+  line-height: 1.6;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 30px;
+  justify-items: center;
+}
+
+.service-card {
+  border: none;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  background: #fff;
+  text-align: center;
+  padding-bottom: 10px;
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+}
+
+.service-img {
+  height: 200px;
+  object-fit: cover;
+  border-bottom: 3px solid #1565c0;
+}
+
+.service-card .card-body {
+  padding: 20px;
+}
+
+.service-card .card-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #0a1f44;
+  margin-bottom: 10px;
+}
+
+.service-card .card-text {
+  font-size: 0.95rem;
+  color: #555;
+  line-height: 1.5;
+}
+
+.learn-more-btn {
+  background-color: #1565c0 !important;
+  border: none !important;
+  border-radius: 30px !important;
+  padding: 6px 20px !important;
+  font-weight: 500 !important;
+  transition: background 0.3s ease !important;
+}
+
+.learn-more-btn:hover {
+  background-color: #0d47a1 !important;
+}
+ 
